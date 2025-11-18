@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Number Guessing Game</h1>
+    <p class="muted">I'm thinking of a number between <strong>1</strong> and <strong>100</strong>. Can you guess it?</p>
+
+    <section class="card">
+      <div class="controls">
+        <label for="guessInput">Enter your guess:</label>
+        <input id="guessInput" type="number" min="1" max="100" placeholder="1 - 100" />
+        <div class="buttons">
+          <button id="guessBtn" class="btn primary">Guess</button>
+          <button id="newGameBtn" class="btn ghost">New Game</button>
+        </div>
+      </div>
+
+      <div id="hint" class="hint">Make your first guess!</div>
+      <div class="meta">
+        <span id="attempts">Attempts: 0</span>
+        <span id="history" class="history"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How to play</h2>
+      <ol>
+        <li>Type a number between 1 and 100.</li>
+        <li>Click <strong>Guess</strong>. You'll get a hint: "Too high", "Too low", or "Correct".</li>
+        <li>The game counts your attempts. Try to guess in as few tries as possible!</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
